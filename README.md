@@ -6,6 +6,20 @@
 
 把一个主题、一篇长文或一份笔记做成信息图。你决定要讲什么、用几张图讲、让读者怎样看。技能调用当前 Agent 的生图模型，交付 PNG 成图、逐图文案和实际用到的资料来源。
 
+<a name="buffett-case"></a>
+
+## 人物故事案例 ·《巴菲特的一生》
+
+一封每股少了 12.5 美分的回购信，怎么让巴菲特买下了一家纺织公司？创作者选了「人物故事」方向和「自然观察手记」预设，把这封信与少年时的第一笔股票、喜诗糖果的一次谈价、晚年写给孩子的捐赠安排画成四页。点击水彩插图可看 1200 × 1500 的 PNG 原图。
+
+| 奥马哈少年的第一笔股票 | 每股差了 12.5 美分 |
+| --- | --- |
+| [![少年巴菲特卖口香糖，送报用的自行车停在一旁](assets/examples/buffett/01-omaha.webp)](assets/examples/buffett/01-omaha.png) | [![巴菲特在织机旁读回购信](assets/examples/buffett/02-textile-mill.webp)](assets/examples/buffett/02-textile-mill.png) |
+| **一盒巧克力值多少钱？** | **留给孩子的一条规矩** |
+| [![巴菲特与芒格在喜诗糖果的柜台前看店员包起礼盒](assets/examples/buffett/03-sees-candies.webp)](assets/examples/buffett/03-sees-candies.png) | [![晚年巴菲特在摆着家人照片的书桌前写信](assets/examples/buffett/04-legacy.webp)](assets/examples/buffett/04-legacy.png) |
+
+想读清谈价的来龙去脉，可以按页查到伯克希尔的股东信和相关资料。想用同样的笔触讲另一个人的故事，可以从这套水彩铅笔预设开始。[逐图文案与资料来源](assets/examples/buffett/story.md) · [自然观察手记风格配方](references/presets.md#field-notes)
+
 ## 同一份内容，给不同读者看
 
 ![地图读法分别为儿童共读、手机阅读与会议投影重排](assets/showcase/format-comparison.jpg)
