@@ -22,7 +22,9 @@
 
 ## 在 Agent 中使用
 
-把项目克隆到 Agent 能读取的工作区，或下载 ZIP 解压，将文件夹命名为 `infograph-studio`。
+**从 SkillHub 安装。** 打开[交互式信息图创作](https://skillhub.cn/skills/user_f94ded0f/infograph-studio)，将页面上的安装提示词发给 Agent。技能标识为 `@user_f94ded0f/infograph-studio`。此版本在线加载样图和案例原图。
+
+**离线使用。** 把项目克隆到 Agent 能读取的工作区，或下载 ZIP 解压，将文件夹命名为 `infograph-studio`。GitHub 完整版包含全部图片。
 
 ```sh
 git clone https://github.com/JulyanXu/infograph-studio.git
