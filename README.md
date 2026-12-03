@@ -51,18 +51,21 @@
 
 ## 用同一份文案挑风格
 
+24 款固定样图共用《读懂一张地图》的文案，让你直接比较画面怎样引导阅读。比如给新手学认路，可看「公共图符」的一符一义。给孩子演示地图模型，可以看「木块教具」怎样摆放部件。展开下方六个分类，点击缩略图可看 PNG 原图。
 
-18 款固定样图使用《读懂一张地图》的同一份核心文案。先看总览，展开感兴趣的分类，点击样图可打开原始 PNG，也可以在[在线图册](https://julyanxu.github.io/infograph-studio/#gallery)按分类和关键词搜索。
+工作台支持把风格分类、阅读任务和关键词一起筛选。例如选「摄影影像」和「讲故事」，再搜「胶片」即可找到摄影接触印样。下载后打开仓库根目录的 index.html 也能筛选。[打开在线图册](https://julyanxu.github.io/infograph-studio/#gallery) · [了解预设的取舍依据](references/preset-curation.md)
 
-![六类风格、十八款样图总览](assets/showcase/style-index.jpg)
+![六类风格、二十四款样图总览](assets/showcase/style-index.jpg)
 
 <details>
-<summary><strong>手绘插画</strong>　自然观察手记 · 水墨山水 · 冒险分镜</summary>
+<summary><strong>手绘插画</strong>　自然观察手记 · 水墨山水 · 冒险分镜 · 黑板粉笔</summary>
 
 <table><tr>
-<td width="33%" valign="top"><a href="assets/presets/field-notes.png"><img src="assets/showcase/field-notes.webp" alt="自然观察手记的地图样图" width="100%"></a><br><strong>自然观察手记</strong><br>水彩铅笔与手写批注，适合围绕一个主体讲解细节。</td>
-<td width="33%" valign="top"><a href="assets/presets/ink-wash.png"><img src="assets/showcase/ink-wash.webp" alt="水墨山水的地图样图" width="100%"></a><br><strong>水墨山水</strong><br>浓淡墨色区分主次，留出的纸白用来安放短句。</td>
-<td width="33%" valign="top"><a href="assets/presets/adventure-comic.png"><img src="assets/showcase/adventure-comic.webp" alt="冒险分镜的地图样图" width="100%"></a><br><strong>冒险分镜</strong><br>把一个问题拆进连续画格，每格呈现一个动作或发现。</td>
+<td width="50%" valign="top"><a href="assets/presets/field-notes.png"><img src="assets/showcase/field-notes.webp" alt="自然观察手记的地图样图" width="100%"></a><br><strong>自然观察手记</strong><br>水彩铅笔与手写批注，适合围绕一个主体讲解细节。</td>
+<td width="50%" valign="top"><a href="assets/presets/ink-wash.png"><img src="assets/showcase/ink-wash.webp" alt="水墨山水的地图样图" width="100%"></a><br><strong>水墨山水</strong><br>浓淡墨色区分主次，留出的纸白用来安放短句。</td>
+</tr><tr>
+<td width="50%" valign="top"><a href="assets/presets/adventure-comic.png"><img src="assets/showcase/adventure-comic.webp" alt="冒险分镜的地图样图" width="100%"></a><br><strong>冒险分镜</strong><br>把一个问题拆进连续画格，每格呈现一个动作或发现。</td>
+<td width="50%" valign="top"><a href="assets/presets/classroom-chalk.png"><img src="assets/showcase/classroom-chalk.webp" alt="黑板粉笔的地图样图" width="100%"></a><br><strong>黑板粉笔</strong><br>深绿板面用粗粉笔画主图，适合老师边指边讲。</td>
 </tr></table>
 
 [查看手绘插画配方](references/presets.md#family-illustration)
@@ -70,12 +73,14 @@
 </details>
 
 <details>
-<summary><strong>信息制图</strong>　交通导视 · 工程蓝图 · 轴测拆解</summary>
+<summary><strong>信息制图</strong>　交通导视 · 工程蓝图 · 轴测拆解 · 公共图符</summary>
 
 <table><tr>
-<td width="33%" valign="top"><a href="assets/presets/transit-map.png"><img src="assets/showcase/transit-map.webp" alt="交通导视的地图样图" width="100%"></a><br><strong>交通导视</strong><br>用线路、站点和转折组织步骤，让读者顺着路径读下去。</td>
-<td width="33%" valign="top"><a href="assets/presets/blueprint.png"><img src="assets/showcase/blueprint.webp" alt="工程蓝图的地图样图" width="100%"></a><br><strong>工程蓝图</strong><br>以网格和局部详图呈现原理，逐项标注部位。</td>
-<td width="33%" valign="top"><a href="assets/presets/axonometric.png"><img src="assets/showcase/axonometric.webp" alt="轴测拆解的地图样图" width="100%"></a><br><strong>轴测拆解</strong><br>用同一视角拉开多个图层，适合解释组成、装配和依赖。</td>
+<td width="50%" valign="top"><a href="assets/presets/transit-map.png"><img src="assets/showcase/transit-map.webp" alt="交通导视的地图样图" width="100%"></a><br><strong>交通导视</strong><br>用线路、站点和转折组织步骤，让读者顺着路径读下去。</td>
+<td width="50%" valign="top"><a href="assets/presets/blueprint.png"><img src="assets/showcase/blueprint.webp" alt="工程蓝图的地图样图" width="100%"></a><br><strong>工程蓝图</strong><br>以网格和局部详图呈现原理，逐项标注部位。</td>
+</tr><tr>
+<td width="50%" valign="top"><a href="assets/presets/axonometric.png"><img src="assets/showcase/axonometric.webp" alt="轴测拆解的地图样图" width="100%"></a><br><strong>轴测拆解</strong><br>用同一视角拉开多个图层，适合解释组成、装配和依赖。</td>
+<td width="50%" valign="top"><a href="assets/presets/pictogram-guide.png"><img src="assets/showcase/pictogram-guide.webp" alt="公共图符的地图样图" width="100%"></a><br><strong>公共图符</strong><br>黄黑图形配短标签，方便初次来访的人扫读。</td>
 </tr></table>
 
 [查看信息制图配方](references/presets.md#family-diagram)
@@ -83,12 +88,14 @@
 </details>
 
 <details>
-<summary><strong>立体手作</strong>　彩纸浮雕 · 黏土微景 · 毛毡贴绣</summary>
+<summary><strong>立体手作</strong>　彩纸浮雕 · 黏土微景 · 毛毡贴绣 · 木块教具</summary>
 
 <table><tr>
-<td width="33%" valign="top"><a href="assets/presets/paper-relief.png"><img src="assets/showcase/paper-relief.webp" alt="彩纸浮雕的地图样图" width="100%"></a><br><strong>彩纸浮雕</strong><br>用剪纸的轮廓和投影分出层次，适合解释结构与组成。</td>
-<td width="33%" valign="top"><a href="assets/presets/clay-diorama.png"><img src="assets/showcase/clay-diorama.webp" alt="黏土微景的地图样图" width="100%"></a><br><strong>黏土微景</strong><br>把抽象要点做成可触摸的微缩物件，适合入门科普。</td>
-<td width="33%" valign="top"><a href="assets/presets/felt-applique.png"><img src="assets/showcase/felt-applique.webp" alt="毛毡贴绣的地图样图" width="100%"></a><br><strong>毛毡贴绣</strong><br>用布片、缝线和织物色差表达层次与连接。</td>
+<td width="50%" valign="top"><a href="assets/presets/paper-relief.png"><img src="assets/showcase/paper-relief.webp" alt="彩纸浮雕的地图样图" width="100%"></a><br><strong>彩纸浮雕</strong><br>用剪纸的轮廓和投影分出层次，适合解释结构与组成。</td>
+<td width="50%" valign="top"><a href="assets/presets/clay-diorama.png"><img src="assets/showcase/clay-diorama.webp" alt="黏土微景的地图样图" width="100%"></a><br><strong>黏土微景</strong><br>把抽象要点做成可触摸的微缩物件，适合入门科普。</td>
+</tr><tr>
+<td width="50%" valign="top"><a href="assets/presets/felt-applique.png"><img src="assets/showcase/felt-applique.webp" alt="毛毡贴绣的地图样图" width="100%"></a><br><strong>毛毡贴绣</strong><br>用布片、缝线和织物色差表达层次与连接。</td>
+<td width="50%" valign="top"><a href="assets/presets/wooden-blocks.png"><img src="assets/showcase/wooden-blocks.webp" alt="木块教具的地图样图" width="100%"></a><br><strong>木块教具</strong><br>用可指认的木件演示组合关系，适合亲子共读。</td>
 </tr></table>
 
 [查看立体手作配方](references/presets.md#family-craft)
@@ -96,12 +103,14 @@
 </details>
 
 <details>
-<summary><strong>平面印刷</strong>　瑞士编辑 · 双色孔版 · 装饰艺术</summary>
+<summary><strong>平面印刷</strong>　瑞士编辑 · 双色孔版 · 装饰艺术 · 档案铅印</summary>
 
 <table><tr>
-<td width="33%" valign="top"><a href="assets/presets/swiss-editorial.png"><img src="assets/showcase/swiss-editorial.webp" alt="瑞士编辑的地图样图" width="100%"></a><br><strong>瑞士编辑</strong><br>用大标题、留白和朱红强调色，让关键结论优先进入视线。</td>
-<td width="33%" valign="top"><a href="assets/presets/risograph.png"><img src="assets/showcase/risograph.webp" alt="双色孔版的地图样图" width="100%"></a><br><strong>双色孔版</strong><br>以两种油墨的叠印、网点与纸纹组织并列观点。</td>
-<td width="33%" valign="top"><a href="assets/presets/art-deco.png"><img src="assets/showcase/art-deco.webp" alt="装饰艺术的地图样图" width="100%"></a><br><strong>装饰艺术</strong><br>几何扇形和对称边框为标题、主图和注释建立层级。</td>
+<td width="50%" valign="top"><a href="assets/presets/swiss-editorial.png"><img src="assets/showcase/swiss-editorial.webp" alt="瑞士编辑的地图样图" width="100%"></a><br><strong>瑞士编辑</strong><br>用大标题、留白和朱红强调色，让关键结论优先进入视线。</td>
+<td width="50%" valign="top"><a href="assets/presets/risograph.png"><img src="assets/showcase/risograph.webp" alt="双色孔版的地图样图" width="100%"></a><br><strong>双色孔版</strong><br>以两种油墨的叠印、网点与纸纹组织并列观点。</td>
+</tr><tr>
+<td width="50%" valign="top"><a href="assets/presets/art-deco.png"><img src="assets/showcase/art-deco.webp" alt="装饰艺术的地图样图" width="100%"></a><br><strong>装饰艺术</strong><br>几何扇形和对称边框为标题、主图和注释建立层级。</td>
+<td width="50%" valign="top"><a href="assets/presets/archive-letterpress.png"><img src="assets/showcase/archive-letterpress.webp" alt="档案铅印的地图样图" width="100%"></a><br><strong>档案铅印</strong><br>木刻插图与铅印字并排，适合读人物与历史材料。</td>
 </tr></table>
 
 [查看平面印刷配方](references/presets.md#family-print)
@@ -109,12 +118,14 @@
 </details>
 
 <details>
-<summary><strong>数字视觉</strong>　夜光星图 · 像素冒险 · 流体渐变</summary>
+<summary><strong>数字视觉</strong>　夜光星图 · 像素冒险 · 流体渐变 · 电子墨水</summary>
 
 <table><tr>
-<td width="33%" valign="top"><a href="assets/presets/night-atlas.png"><img src="assets/showcase/night-atlas.webp" alt="夜光星图的地图样图" width="100%"></a><br><strong>夜光星图</strong><br>用明亮节点和轨迹连接概念，适合表现关系与网络。</td>
-<td width="33%" valign="top"><a href="assets/presets/pixel-quest.png"><img src="assets/showcase/pixel-quest.webp" alt="像素冒险的地图样图" width="100%"></a><br><strong>像素冒险</strong><br>将步骤变成清楚的像素场景，用物品栏容纳图例和标签。</td>
-<td width="33%" valign="top"><a href="assets/presets/gradient-mesh.png"><img src="assets/showcase/gradient-mesh.webp" alt="流体渐变的地图样图" width="100%"></a><br><strong>流体渐变</strong><br>柔和色域围出信息区域，细线连接相邻概念。</td>
+<td width="50%" valign="top"><a href="assets/presets/night-atlas.png"><img src="assets/showcase/night-atlas.webp" alt="夜光星图的地图样图" width="100%"></a><br><strong>夜光星图</strong><br>用明亮节点和轨迹连接概念，适合表现关系与网络。</td>
+<td width="50%" valign="top"><a href="assets/presets/pixel-quest.png"><img src="assets/showcase/pixel-quest.webp" alt="像素冒险的地图样图" width="100%"></a><br><strong>像素冒险</strong><br>将步骤变成清楚的像素场景，用物品栏容纳图例和标签。</td>
+</tr><tr>
+<td width="50%" valign="top"><a href="assets/presets/gradient-mesh.png"><img src="assets/showcase/gradient-mesh.webp" alt="流体渐变的地图样图" width="100%"></a><br><strong>流体渐变</strong><br>柔和色域围出信息区域，细线连接相邻概念。</td>
+<td width="50%" valign="top"><a href="assets/presets/e-paper.png"><img src="assets/showcase/e-paper.webp" alt="电子墨水的地图样图" width="100%"></a><br><strong>电子墨水</strong><br>用黑白、字重和线型分层，适合手机或纸面速查。</td>
 </tr></table>
 
 [查看数字视觉配方](references/presets.md#family-digital)
@@ -122,12 +133,14 @@
 </details>
 
 <details>
-<summary><strong>摄影影像</strong>　编辑静物 · 微距摄影 · 蓝晒摄影</summary>
+<summary><strong>摄影影像</strong>　编辑静物 · 微距摄影 · 蓝晒摄影 · 摄影接触印样</summary>
 
 <table><tr>
-<td width="33%" valign="top"><a href="assets/presets/studio-flatlay.png"><img src="assets/showcase/studio-flatlay.webp" alt="编辑静物的地图样图" width="100%"></a><br><strong>编辑静物</strong><br>从正上方拍摄一组实物，用间距与标注组织清单。</td>
-<td width="33%" valign="top"><a href="assets/presets/macro-lens.png"><img src="assets/showcase/macro-lens.webp" alt="微距摄影的地图样图" width="100%"></a><br><strong>微距摄影</strong><br>用局部特写和短图注揭示肉眼容易忽略的细节。</td>
-<td width="33%" valign="top"><a href="assets/presets/cyanotype.png"><img src="assets/showcase/cyanotype.webp" alt="蓝晒摄影的地图样图" width="100%"></a><br><strong>蓝晒摄影</strong><br>以实物曝光留下的蓝白剪影和纹理呈现物体轮廓。</td>
+<td width="50%" valign="top"><a href="assets/presets/studio-flatlay.png"><img src="assets/showcase/studio-flatlay.webp" alt="编辑静物的地图样图" width="100%"></a><br><strong>编辑静物</strong><br>从正上方拍摄一组实物，用间距与标注组织清单。</td>
+<td width="50%" valign="top"><a href="assets/presets/macro-lens.png"><img src="assets/showcase/macro-lens.webp" alt="微距摄影的地图样图" width="100%"></a><br><strong>微距摄影</strong><br>用局部特写和短图注揭示肉眼容易忽略的细节。</td>
+</tr><tr>
+<td width="50%" valign="top"><a href="assets/presets/cyanotype.png"><img src="assets/showcase/cyanotype.webp" alt="蓝晒摄影的地图样图" width="100%"></a><br><strong>蓝晒摄影</strong><br>以实物曝光留下的蓝白剪影和纹理呈现物体轮廓。</td>
+<td width="50%" valign="top"><a href="assets/presets/contact-sheet.png"><img src="assets/showcase/contact-sheet.webp" alt="摄影接触印样的地图样图" width="100%"></a><br><strong>摄影接触印样</strong><br>并置一组灰阶照片，以红色选片笔点出观察对象。</td>
 </tr></table>
 
 [查看摄影影像配方](references/presets.md#family-photo)

@@ -592,7 +592,7 @@ dialog::backdrop {
   gap: 5px;
 }
 
-.filter-categories button, #style-search {
+.filter-categories button, #style-search, #reading-task {
   color: var(--ink);
   background: var(--paper);
   border: 1px solid var(--line);
@@ -622,15 +622,41 @@ dialog::backdrop {
   color: var(--muted);
 }
 
+.filter-fields {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+#reading-task {
+  padding: 8px 10px;
+}
+
 #style-search {
   width: 210px;
   padding: 8px 12px;
 }
 
-#result-count {
-  margin: 12px 0 14px;
+.filter-summary {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-height: 48px;
+}
+
+#result-count, #clear-filters {
+  margin: 0;
   color: var(--muted);
   font-size: 13px;
+}
+
+#clear-filters {
+  padding: 6px 0;
+  border: 0;
+  background: transparent;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
 }
 
 #no-results {
@@ -638,13 +664,15 @@ dialog::backdrop {
   padding: 36px 12px;
 }
 
-#no-results button, #viewer-recipe {
+#viewer-recipe {
   margin-top: 14px;
 }
 
 @media (max-width: 600px) {
   .filter-controls { align-items: stretch; gap: 10px; }
-  .search-label, #style-search { width: 100%; }
+  .filter-fields { display: grid; grid-template-columns: auto minmax(0, 1fr); width: 100%; }
+  .search-label { min-width: 0; }
+  #style-search { width: 100%; }
   .filter-categories button { padding: 7px 10px; }
 }
 

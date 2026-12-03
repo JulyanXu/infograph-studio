@@ -71,7 +71,9 @@
   const defaultLayouts = {
     "clay-diorama":"分组网格","studio-flatlay":"分组网格","blueprint":"焦点标注","risograph":"分组网格",
     "pixel-quest":"焦点标注","paper-relief":"焦点标注","macro-lens":"分组网格","transit-map":"步骤流程",
-    "adventure-comic":"步骤流程","axonometric":"层级树","swiss-editorial":"分组网格","gradient-mesh":"分组网格"
+    "adventure-comic":"步骤流程","axonometric":"层级树","swiss-editorial":"分组网格","gradient-mesh":"分组网格",
+    "classroom-chalk":"焦点标注","pictogram-guide":"分组网格","wooden-blocks":"焦点标注",
+    "archive-letterpress":"焦点标注","e-paper":"分组网格","contact-sheet":"分组网格"
   };
   const readOptions = () => Object.fromEntries(Object.entries(controls).map(([key, node]) => [key, node.value]));
   function ratioFor(value) {
@@ -210,7 +212,8 @@
         }
       });
     } else if (name === "分组网格") {
-      if (r < 0.72) {
+      const indexStyle = values.layout === baseLabel && ["pictogram-guide", "e-paper"].includes(card.id);
+      if (r < 0.72 || (indexStyle && r <= 1.25)) {
         ["主题甲", "主题乙", "主题丙"].forEach((label, index) => {
           cardBlock(7, 28 + index * 18, 86, 15, label);
         });
