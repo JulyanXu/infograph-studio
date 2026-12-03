@@ -2,7 +2,7 @@
 
 // On the public site, open the rendered documentation. Local copies keep their offline links.
 if (location.hostname === "julyanxu.github.io") {
-  for (const link of document.querySelectorAll('a[href^="references/"][href$=".md"]')) {
+  for (const link of document.querySelectorAll('a[href^="references/"][href$=".md"], a[href^="assets/examples/practice/"][href$=".md"]')) {
     link.href = "https://github.com/JulyanXu/infograph-studio/blob/main/" + link.getAttribute("href");
   }
 }

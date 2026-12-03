@@ -2,7 +2,7 @@
 
 把一个主题、一篇长文或一份笔记做成一组信息图。你和 Agent 商量哪些内容要展开、哪些可以删，再确认逐图提纲。可以直接在对话中看样图，也可以到网页工作台选画风和版式。当前 Agent 调用自己的生图模型，交付 **PNG 原图、逐图文案和资料来源**。
 
-**[浏览 24 款风格样图](https://julyanxu.github.io/infograph-studio/#gallery)** · [配置设计方案](https://julyanxu.github.io/infograph-studio/#designer) · [在 Agent 中开始制作](#quick-start) · [下载技能 ZIP](https://github.com/JulyanXu/infograph-studio/archive/refs/heads/main.zip)
+**[看六种风格的实操](#practice)** · [浏览 24 款风格样图](https://julyanxu.github.io/infograph-studio/#gallery) · [配置设计方案](https://julyanxu.github.io/infograph-studio/#designer) · [在 Agent 中开始制作](#quick-start) · [下载技能 ZIP](https://github.com/JulyanXu/infograph-studio/archive/refs/heads/main.zip)
 
 <a name="buffett-case"></a>
 
@@ -46,6 +46,22 @@ git clone https://github.com/JulyanXu/infograph-studio.git
 | 校对和返修 | 「只改第二页，把图例放到对应符号旁。」校对发现文字、数字或图形有误时，Agent 只自动重做出错的那页一次，仍有误再由你决定。 |
 
 工作台会把你选的风格、比例和版式写成可复制的设计指令。下载项目后，双击根目录的 `index.html` 也能离线选样。当前 Agent 无法生图时，你可以切换到支持生图的 Agent，或先完成逐图文案、来源和生图提示词再交接。
+
+<a name="practice"></a>
+
+## 六个题目，六种做法
+
+想试做一张？点缩略图看 PNG 原图，点图下的链接看创作需求、逐字文案、生图提示词和来源说明。可以把案例里的数字、物件或活动规则换成自己的，再交给 Agent。[在工作台浏览这些案例](https://julyanxu.github.io/infograph-studio/#practice)
+
+| 一组数，两种典型值 | 一只杯子，两种窗光 | 30 分钟读书会 |
+| --- | --- | --- |
+| [![黑板粉笔图，用五个数演示平均数与中位数](assets/examples/practice/number-summary.webp)](assets/examples/practice/number-summary.png) | [![黑白摄影接触印样，同一只杯子在两种窗光下的影子](assets/examples/practice/window-light.webp)](assets/examples/practice/window-light.png) | [![交通导视图，用带时间的站点串起读书会流程](assets/examples/practice/library-route.webp)](assets/examples/practice/library-route.png) |
+| **黑板粉笔** · [带学生算平均数和中位数](assets/examples/practice/number-summary.md) | **摄影接触印样** · [在窗边做一次光向对照练习](assets/examples/practice/window-light.md) | **交通导视** · [照着线路主持半小时读书会](assets/examples/practice/library-route.md) |
+
+| 雨落在街区之后 | 带一本书来换 | 把会议结论写成行动项 |
+| --- | --- | --- |
+| [![彩纸浮雕图，沿街面和土壤剖面追踪雨水](assets/examples/practice/rain-garden.webp)](assets/examples/practice/rain-garden.png) | [![双色孔版海报，用图形和短句说明换书办法](assets/examples/practice/book-swap.webp)](assets/examples/practice/book-swap.png) | [![电子墨水行动卡，用四项约定把会议结论写具体](assets/examples/practice/meeting-actions.webp)](assets/examples/practice/meeting-actions.png) |
+| **彩纸浮雕** · [给街坊讲清雨水花园的作用](assets/examples/practice/rain-garden.md) | **双色孔版** · [给社区换书摊制作规则海报](assets/examples/practice/book-swap.md) | **电子墨水** · [把模糊的会议结论改写成行动卡](assets/examples/practice/meeting-actions.md) |
 
 ## 按读者要做的事挑风格
 
